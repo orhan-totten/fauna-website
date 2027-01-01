@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fauna: join the waiting list</title>
+<meta name="description" content="Grow an animal while you revise. Join the waiting list and pick one premium pack free when Fauna launches on iPhone.">
+<meta name="theme-color" content="#17694c">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #17694c; color: #fff; font: 18px/1.5 -apple-system, system-ui, sans-serif; }
+h1, h2, button, summary { font-family: ui-rounded, -apple-system, system-ui, sans-serif; }
+main { max-width: 30rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
+.scene { height: 15rem; background: url(images/wood.svg) 50% 100% / cover; display: flex; align-items: flex-end; justify-content: center; gap: .25rem; padding-bottom: 1rem; }
+.animal { position: relative; width: 6.75rem; height: 6.75rem; }
+.packs { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.packs li { border-radius: 16px; overflow: hidden; background: #fff; color: #1c2b25; font-weight: 700; font-size: .95rem; text-align: center; }
+.packs div { height: 7.5rem; background-size: cover; background-position: 50% 100%; display: flex; justify-content: center; align-items: flex-end; padding-bottom: .3rem; }
+.packs span.name { display: block; padding: .45rem .25rem; }
+.animal.big { width: 10rem; height: 10rem; }
+.animal img { position: absolute; inset: 0; width: 100%; height: 100%; }
+h1 { font-size: 2.3rem; line-height: 1.1; margin: 1.75rem 0 .75rem; }
+h2 { font-size: 1.3rem; margin: 2.5rem 0 .5rem; }
+p { margin: .5rem 0; }
+/* The mailing list's own form, made to match the page. */
+.join { background: #fff; color: #1c2b25; border-radius: 20px; padding: 1.25rem; margin-top: 1.5rem; }
+.join h2 { margin: 0 0 .75rem; }
+.join a { color: #17694c; } a { color: #ffd35c; }
+.small { font-size: .9rem; margin-top: .8rem; }
+.join .emailoctopus-form-wrapper { padding: 0 !important; margin: 0 !important; max-width: none !important; background: none !important; }
+.join .form-container { padding: 0 !important; margin: 0 !important; background: none !important; }
+.join form:not([style*="none"]) { display: flex !important; flex-direction: column; }
+.join .main-form { display: contents !important; }
+.join .emailoctopus-form-row { margin: 0 !important; width: 100%; }
+.join input[type=email] { width: 100%; height: auto !important; font: 18px/1.4 -apple-system, system-ui, sans-serif !important; padding: .8rem 1rem !important; border: 2px solid #8aa398 !important; border-radius: 12px !important; color: #1c2b25 !important; }
+.join .emailoctopus-form-row-consent { order: 1; display: flex !important; gap: .7rem; align-items: center; margin: .9rem 0 !important; text-align: left; }
+.join .emailoctopus-form-row-consent input { width: 1.5rem; height: 1.5rem; margin: 0; flex: none; accent-color: #17694c; }
+.join .emailoctopus-form-row-consent label { margin: 0; font: 400 16px/1.4 -apple-system, system-ui, sans-serif !important; color: inherit !important; }
+.join input[type=submit] { order: 2; width: 100%; margin: 0 !important; padding: .95rem !important; border: 0 !important; border-radius: 14px !important; background: #ffd35c !important; color: #33240a !important; font: 700 1.15rem ui-rounded, -apple-system, system-ui, sans-serif !important; cursor: pointer; }
+.join .emailoctopus-form-row--componentized { margin-top: .9rem !important; }
+.join .emailoctopus-form-row--componentized label { font: 600 16px/1.4 -apple-system, system-ui, sans-serif !important; color: inherit !important; }
+.join [role=combobox] > div:first-child { border: 2px solid #8aa398 !important; border-radius: 12px !important; min-height: 54px; }
+.join [role=combobox], .join [role=listbox], .join [role=option] { font: 18px/1.4 -apple-system, system-ui, sans-serif !important; color: #1c2b25 !important; }
+.join [role=combobox] span { color: #1c2b25 !important; font: inherit !important; }
+.join form > div:last-child { order: 3; }
+.join .emailoctopus-success-message, .join .emailoctopus-error-message { font: 600 18px/1.45 -apple-system, system-ui, sans-serif !important; margin: 0 0 .5rem !important; text-align: left; }
+.join .emailoctopus-success-message { color: #17694c !important; } .join .emailoctopus-error-message { color: #a02018 !important; }
+.join .emailoctopus-success-message:empty, .join .emailoctopus-error-message:empty { display: none; }
+:focus-visible { outline: 3px solid #2b2350 !important; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="scene" role="img" aria-label="A dragon, a hedgehog and a Tyrannosaurus"><span class="animal "><img src="images/dragon-body.svg" alt=""><img src="images/dragon-head.svg" alt=""></span><span class="animal big"><img src="images/hedgehog-body.svg" alt=""><img src="images/hedgehog-head.svg" alt=""></span><span class="animal "><img src="images/tyrannosaurus-body.svg" alt=""><img src="images/tyrannosaurus-head.svg" alt=""></span></div>
+<main>
+<h1>Grow an animal while you revise</h1>
+<p>Or a dragon. Or a T. rex. Stay focused and it grows. Leave for TikTok and it dies. Coming soon to iPhone.</p>
+
+<div class="join">
+<h2>Join the waiting list</h2>
+<script async src="https://eocampaign1.com/form/3c7c8b62-060a-11f2-b069-6b6fb03b9416.js" data-form="3c7c8b62-060a-11f2-b069-6b6fb03b9416"></script>
+<noscript><p>Please turn on JavaScript to join, or email <a href="mailto:hello.fauna@icloud.com">hello.fauna@icloud.com</a>.</p></noscript>
+<p class="small">No newsletter. Just one email when Fauna is ready to download, with the code for your free premium pack. <a href="privacy.html#waiting-list">How we use your email</a></p>
+<p class="small">Protected by reCAPTCHA. Google’s <a href="https://policies.google.com/privacy">privacy policy</a> and <a href="https://policies.google.com/terms">terms</a> apply.</p>
+</div>
+
+<h2>Pick 1 of these 10 premium packs</h2>
+<p>It’s on top of the 24 animals everyone gets with Fauna.</p>
+<ul class="packs">
+<li><div style="background-image:url(images/castle.svg)"><span class="animal "><img src="images/dragon-body.svg" alt=""><img src="images/dragon-head.svg" alt=""></span></div><span class="name">Medieval legends</span></li>
+<li><div style="background-image:url(images/fernvalley.svg)"><span class="animal "><img src="images/tyrannosaurus-body.svg" alt=""><img src="images/tyrannosaurus-head.svg" alt=""></span></div><span class="name">Dinosaurs</span></li>
+<li><div style="background-image:url(images/shrine.svg)"><span class="animal "><img src="images/kitsune-body.svg" alt=""><img src="images/kitsune-head.svg" alt=""></span></div><span class="name">Japanese folklore</span></li>
+<li><div style="background-image:url(images/abyss.svg)"><span class="animal "><img src="images/anglerfish-body.svg" alt=""><img src="images/anglerfish-head.svg" alt=""></span></div><span class="name">Deep sea</span></li>
+<li><div style="background-image:url(images/olympus.svg)"><span class="animal "><img src="images/pegasus-body.svg" alt=""><img src="images/pegasus-head.svg" alt=""></span></div><span class="name">Greek mythology</span></li>
+<li><div style="background-image:url(images/teagarden.svg)"><span class="animal "><img src="images/cheshirecat-body.svg" alt=""><img src="images/cheshirecat-head.svg" alt=""></span></div><span class="name">Wonderland</span></li>
+<li><div style="background-image:url(images/mammothsteppe.svg)"><span class="animal "><img src="images/woollymammoth-body.svg" alt=""><img src="images/woollymammoth-head.svg" alt=""></span></div><span class="name">Ice Age</span></li>
+<li><div style="background-image:url(images/rift.svg)"><span class="animal "><img src="images/giraffe-body.svg" alt=""><img src="images/giraffe-head.svg" alt=""></span></div><span class="name">Africa</span></li>
+<li><div style="background-image:url(images/shelf.svg)"><span class="animal "><img src="images/orca-body.svg" alt=""><img src="images/orca-head.svg" alt=""></span></div><span class="name">Antarctica</span></li>
+<li><div style="background-image:url(images/monsoon.svg)"><span class="animal "><img src="images/snowleopard-body.svg" alt=""><img src="images/snowleopard-head.svg" alt=""></span></div><span class="name">Asia</span></li>
+</ul>
+<p>The creature in the picture is yours straight away. Revise to earn acorns and unlock the rest of the pack.</p>
+<p>One pack per person. You’ll need an iPhone, and codes last up to six months.</p>
+
+<h2>Race your friends</h2>
+<p>Add your friends and see who has focused the most this week. Fauna tells you when one of them overtakes you.</p>
+</main>
+<script>
+// The mailing list's button says Subscribe. Ours says what people get.
+const named = new MutationObserver(() => {
+  const button = document.querySelector(".join input[type=submit]");
+  if (button) { button.value = "Join and get a premium pack free"; named.disconnect(); }
+});
+named.observe(document.querySelector(".join"), { childList: true, subtree: true });
+</script>
+</body>
+</html>
